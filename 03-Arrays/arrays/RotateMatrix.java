@@ -27,7 +27,6 @@ public class RotateMatrix {
             }
         }
 
-        // Reverse each row
         for (int i = 0; i < n; i++) {
             int left = 0;
             int right = n - 1;
