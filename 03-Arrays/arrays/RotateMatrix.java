@@ -19,7 +19,6 @@ public class RotateMatrix {
             }
         }
 
-        // Transpose matrix
         for (int i = 0; i < n; i++) {
             for (int j = i + 1; j < n; j++) {
                 int temp = a[i][j];
